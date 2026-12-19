@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "network": {
+    "name": "Solana EdgeNet",
+    "environment": "experimental-testnet",
+    "rpc": "https://edgenet.solana.com/",
+    "genesisHash": "wnK3YuJPu95kQmNkCsSNZVphQBANPDxqXVrwBQndFWk"
+  },
+  "chainReceipts": [
+    {
+      "id": "bunkr-native-transfer",
+      "kind": "system-transfer",
+      "txId": "30407e3bbebbdb28bffca75dd2f18b81b6d7222f14edc4463e3c61fc0957498d",
+      "txIdEncoding": "hex-message-hash",
+      "commitmentAtObservation": "finalized",
+      "slot": 405941,
+      "transactionVersion": 2,
+      "signatureScheme": "ML-DSA-44",
+      "wireBytes": 3906,
+      "lamports": 1000000,
+      "x402Settlement": false,
+      "explorer": "https://explorer.solana.com/tx/30407e3bbebbdb28bffca75dd2f18b81b6d7222f14edc4463e3c61fc0957498d?cluster=custom&customUrl=https%3A%2F%2Fedgenet.solana.com",
+      "evidence": {
+        "kind": "historical-observation",
+        "rehearsal": "https://github.com/Solizardking/z402/pull/36"
+      }
+    }
+  ],
+  "offlineExperiments": [
+    {
+      "id": "kit-v2-size-boundary",
+      "kind": "unsigned-sdk-size-check",
+      "sdk": "@solana/kit",
+      "sdkVersion": "8.7.0-experimental-20261218140548",
+      "broadcast": false,
+      "x402Settlement": false,
+      "results": [
+        {
+          "wireBytes": 8191,
+          "accepted": true
+        },
+        {
+          "wireBytes": 8192,
+          "accepted": true
+        },
+        {
+          "wireBytes": 8193,
+          "accepted": false
+        }
+      ],
+      "relatedConformance": "https://github.com/Solizardking/bunkr/pull/22"
+    }
+  ]
+}
